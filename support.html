@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sweep SF Support</title>
+<meta name="description" content="Answers to common questions about Sweep SF, and how to reach support.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --rule: #e5e5ea;
+    --card: #f5f5f7;
+    --link: #0066cc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --rule: #2c2c2e;
+      --card: #1c1c1e;
+      --link: #4da3ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 0.6em; }
+  p, li { margin: 0 0 0.8em; }
+  ul { padding-left: 1.2em; margin: 0 0 1em; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .meta { color: var(--muted); margin: 0 0 1.5em; }
+  .contact { background: var(--card); border-radius: 14px; padding: 16px 18px; margin: 0 0 1.5em; }
+  .contact p:last-child { margin-bottom: 0; }
+  details { border-bottom: 1px solid var(--rule); padding: 12px 0; }
+  details:first-of-type { border-top: 1px solid var(--rule); }
+  summary { cursor: pointer; font-weight: 600; list-style: none; padding-right: 1.5em; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 0; top: 0; color: var(--muted); font-weight: 400; }
+  details[open] summary::after { content: "–"; }
+  details > div { padding-top: 8px; }
+  details > div > :last-child { margin-bottom: 0; }
+  footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sweep SF Support</h1>
+  <p class="meta">Street cleaning reminders for San Francisco, for your side of the street.</p>
+
+  <div class="contact">
+    <p><strong>Contact:</strong> <a href="mailto:sfbasupport@icloud.com">sfbasupport@icloud.com</a></p>
+    <p>Something wrong with a spot? In the app, open the vehicle and tap <strong>Report a Problem with This Spot</strong>, or go to Settings › <strong>Report a Problem</strong>. You'll see everything in the report before you send it, including any recent app events (what the app did and whether it worked, with no locations), which you can leave out.</p>
+  </div>
+
+  <h2>Reminders and sides</h2>
+
+  <details>
+    <summary>Why do I get reminders for both sides of the street?</summary>
+    <div>
+      <p>A phone's GPS is good to about 5–10 m, and most San Francisco streets are 12–20 m wide, so the location alone often can't tell which side you're on. Until you choose, Sweep SF covers both sides so you never miss a sweep.</p>
+      <p>Answer the “Which side?” notification, or open the vehicle and tap your side. Once you've chosen the same side at a spot twice, Sweep SF remembers it and uses it when you park there again. After the first time it still asks, and reminds you for both sides.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>It picked the wrong side. How do I fix it?</summary>
+    <div>
+      <p>Open the vehicle and tap the other side under <strong>Side of the street</strong>, or tap <strong>Fix on Map</strong> to move the pin onto the curb where you parked. Reminders change right away.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>When do reminders come?</summary>
+    <div>
+      <p>For daytime cleaning: the evening before, a heads-up before it starts (1 hour by default) and a last call 5 minutes before tickets start. For overnight cleaning: a reminder at bedtime instead of a 2am alarm, unless you ask to be woken. Posted no-parking hours and time limits get the same kind of alerts. Sweep SF also warns you before a car breaks the 72-hour rule; that's on by default too.</p>
+      <p>Change them in Settings › <strong>Reminders</strong>; <strong>Posted Time Limits</strong> and <strong>72-Hour Rule</strong> are under Also Warn About. <strong>Send a Test Notification</strong> there shows what one looks like; it's time-sensitive, so you can check that it gets through your Focus.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Why does Sweep SF need notifications, and what is “Time Sensitive”?</summary>
+    <div>
+      <p>The reminders are the app. Without notifications it can only show the times when you open it.</p>
+      <p>Time Sensitive lets the alerts that come just before a deadline (the heads-up, the bedtime reminder and the 5-minute last call) through a Focus such as Sleep or Work. The evening-before reminder isn't time-sensitive. Turn it on in the iPhone's Settings › Notifications › Sweep SF.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Do reminders work on city holidays?</summary>
+    <div>
+      <p>Yes. Sweep SF follows SFMTA's holiday enforcement schedule: daytime street cleaning isn't enforced on city holidays, but overnight cleaning still is on most of them. Posted time limits are off on holidays; meters are enforced except on New Year's Day, Thanksgiving and Christmas.</p>
+    </div>
+  </details>
+
+  <h2>Saving your spot</h2>
+
+  <details>
+    <summary>What permissions does Sweep SF ask for?</summary>
+    <div>
+      <ul>
+        <li><strong>Notifications</strong> for the reminders.</li>
+        <li><strong>Location</strong> to save where you parked. “While Using” is enough to save a spot by hand.</li>
+        <li><strong>Location: Always</strong> only for Detect Parking and for automations and NFC tags that save your spot while the app is closed.</li>
+        <li><strong>Precise Location</strong>, because the side of the street is a matter of a few meters.</li>
+        <li><strong>Motion &amp; Fitness</strong> (optional) helps Detect Parking tell driving from walking or a bus ride, and saves battery.</li>
+      </ul>
+      <p>You can change any of them in the iPhone's Settings › Sweep SF. The app's Settings › Permissions shows what's missing.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How does Detect Parking work, and what about battery?</summary>
+    <div>
+      <p>Detect Parking notices when a drive ends and saves where the car stopped. While you're not driving it only watches for large moves, without GPS. When a drive starts, GPS runs until you park and walk away, then turns off. Only the parked spot is kept; the route is deleted.</p>
+      <p>It works only in San Francisco: stops elsewhere are skipped. Bus and ride trips are skipped or asked about, and every detected spot's notification has <strong>Adjust</strong> and <strong>Undo</strong>.</p>
+      <p>It can miss very short moves (like across the street for street cleaning): tap <strong>Moved</strong> before you move. After you force-quit the app or in Low Power Mode, it may pause until you open the app again.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What other ways are there to save a spot?</summary>
+    <div>
+      <p>Tap <strong>Park</strong> on a vehicle and use your current location, or <strong>Choose on map or search</strong> to place the pin yourself. You can also share a place from Apple Maps to Sweep SF, tap the <strong>I Parked</strong> widget, or set up a Shortcuts automation for when CarPlay or your car's Bluetooth disconnects, or an NFC tag. Settings › <strong>Automatic Saving</strong> walks you through each one.</p>
+    </div>
+  </details>
+
+  <h2>Flood alerts</h2>
+
+  <details>
+    <summary>How do flood alerts work?</summary>
+    <div>
+      <p>When the National Weather Service issues a flood or coastal flood warning, watch or advisory for San Francisco, and your vehicle is parked on the street where the City's flood maps show water can reach, Sweep SF tells you when the water may come and when to move to higher ground. For coastal floods it uses NOAA's tide predictions.</p>
+      <p>The vehicle's screen shows whether a spot is in a flood zone even when there's no alert. Sweep SF checks for alerts when it runs (opened, after you park, and in the background when iOS allows), so a sudden flash flood warning can come before it checks. The vehicle's screen and Settings › Reminders say when flood alerts were last checked; if it's been more than a few hours, open Sweep SF while a storm or high tide is coming. The most serious ones also reach every phone as iOS Emergency Alerts. Turn flood alerts off in Settings › Reminders › <strong>Flood Alerts</strong>.</p>
+    </div>
+  </details>
+
+  <h2>Data and limits</h2>
+
+  <details>
+    <summary>Where does the information come from?</summary>
+    <div>
+      <ul>
+        <li>Street cleaning, parking regulations, streets, painted curbs and meters: the City and County of San Francisco's open data, <a href="https://data.sf.gov/">DataSF</a>, looked up each time you park.</li>
+        <li>Holidays: <a href="https://www.sfmta.com/getting-around/drive-park/holiday-enforcement-schedule">SFMTA's holiday enforcement schedule</a>.</li>
+        <li>Flood zones: SFPUC's 100-Year Storm Flood Risk Zone, BCDC's Adapting to Rising Tides map and FEMA flood zones, through DataSF.</li>
+        <li>Flood alerts: the National Weather Service. Tide times: NOAA.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>What can't Sweep SF know?</summary>
+    <div>
+      <ul>
+        <li><strong>Temporary signs</strong> for moving vans, construction, film shoots or events aren't checked. Look for orange signs.</li>
+        <li>City data can lag behind new signs, and some blocks have no street cleaning listed. Those show “No street cleaning listed”.</li>
+        <li>GPS can be off by several meters, so check a spot near a corner, a driveway or a painted curb.</li>
+        <li>Notifications can be late if your iPhone is off or out of battery.</li>
+      </ul>
+      <p><strong>Posted signs always win.</strong> Sweep SF is a helper, and you're responsible for where you park.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Does Sweep SF work outside San Francisco?</summary>
+    <div>
+      <p>No. It uses San Francisco's own data, so a spot saved outside the city gets no street cleaning reminders.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What happens to my data?</summary>
+    <div>
+      <p>Your vehicles and spots stay on your iPhone and, if your iPhone is signed in to iCloud, in your own iCloud account. There's no Sweep SF account. Settings › <strong>iCloud</strong> in the app shows whether sync is on and what it covers. To look up the rules, the parked location is sent to the City's open-data service. Read the <a href="privacy.html">privacy policy</a> for details.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Moving to a new iPhone?</summary>
+    <div>
+      <p>With iCloud on, your vehicles, permits and spots come back on their own when you sign in to iCloud on the new iPhone. They also move with an iPhone backup or Quick Start. Either way, open Sweep SF once so it can schedule your reminders again and check its permissions.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can someone else in my household see our car?</summary>
+    <div>
+      <p>Yes. Open the vehicle and tap <strong>Share with Household</strong> at the top, next to Edit, then send the invitation with Messages, Mail or a link. You all see its spot and permits, and each iPhone gets its own reminders. The people you invite can save a new spot or mark it moved, unless you choose <strong>View only</strong>. Both iPhones need to be signed in to iCloud.</p>
+      <p>The same button shows who's in the share and lets you stop sharing. On a vehicle shared with you it reads <strong>Shared with You</strong>, where you can remove yourself. Deleting a shared vehicle on your iPhone only removes it from your iPhone; the owner keeps it.</p>
+    </div>
+  </details>
+
+  <footer>
+    <p>Sweep SF is not affiliated with the City and County of San Francisco or SFMTA. <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</main>
+</body>
+</html>
