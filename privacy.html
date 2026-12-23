@@ -62,14 +62,14 @@
 <body>
 <main>
   <h1>Sweepside Privacy Policy</h1>
-  <p class="meta">Effective December 18, 2026</p>
+  <p class="meta">Effective December 22, 2026</p>
 
   <div class="summary">
     <p><strong>In short:</strong></p>
     <ul>
       <li>Sweepside has no accounts, no server of its own, no ads, no analytics and no tracking.</li>
       <li>Your vehicles, spots, permits and settings are kept on your iPhone and, if you use iCloud, in your own iCloud account.</li>
-      <li>To look up a block's rules, the area around the parked location is sent to that city's open-data service (in San Francisco, DataSF).</li>
+      <li>To look up a block's rules, the area around a spot is sent to that city's public data services (in San Francisco, DataSF). The "Can I park here?" map sends the areas you look at, which can be the area around you when it opens.</li>
       <li>We, the developer, don't receive any of your data unless you email us.</li>
       <li>If you buy Sweepside Pro or start its free trial, Apple handles it. We don't receive your name, Apple Account or payment details.</li>
     </ul>
@@ -101,7 +101,7 @@
   <p>If you share a vehicle with someone (for example, someone in your household), the people you invite through iCloud sharing see that vehicle, its spot, its history and its permits. They can update them too. iCloud shows each of you the other's name or Apple Account. You can stop sharing at any time, and anyone you invited can leave.</p>
 
   <h2>Location</h2>
-  <p>Sweepside uses your location to save where you parked. With <strong>Detect Parking</strong> turned on (it's optional, and asks for Location set to Always), it notices when a drive ends:</p>
+  <p>Sweepside uses your location to save where you parked, and to move the "Can I park here?" map to where you are (what the map sends is described below). With <strong>Detect Parking</strong> turned on (it's optional, and asks for Location set to Always), it notices when a drive ends:</p>
   <ul>
     <li>While you're not driving, it only watches for large moves and for leaving the area around you and your car, without GPS.</li>
     <li>When a drive starts, GPS runs until you've parked and walked away, then turns off.</li>
@@ -115,25 +115,45 @@
   <p>Sweepside Pro and its 1-month free trial are in-app purchases made through Apple's App Store, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Sweepside checks on your iPhone, with Apple's StoreKit, whether you own them. Nothing about the purchase is sent to us; App Store Connect only shows us sales totals, not who bought.</p>
 
   <h2>What is sent, where and why</h2>
-  <p>Sweepside talks directly to these public services. None of them gets your name, an account, or an identifier for you or your iPhone. Like any web request, they see your IP address.</p>
+  <p>Sweepside talks directly to these public services. None of them gets your name, an account, or an identifier for you or your iPhone. Like any web request, they see your IP address, and each request names the app, its version and your iOS version. Requests to DataSF carry Sweepside's own app key, which is the same for everyone. The City of Chicago's map server and Adresses Québec set security cookies of their own, which iOS sends back only to them.</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th>Service</th><th>What it receives</th><th>Why</th></tr></thead>
     <tbody>
       <tr>
-        <td>DataSF (data.sf.gov), the City and County of San Francisco's open data, hosted by Tyler Technologies</td>
-        <td>A small square around a parked spot (at most about 90 m across), or around the pin while you place it, and street names</td>
-        <td>To find that block's street cleaning, parking rules, curbs, meters and flood zones. Sent when you save or adjust a spot, and when Sweepside checks a saved spot again.</td>
+        <td>Each city's public data services, for a spot in that city:
+          <ul>
+            <li>San Francisco: DataSF (data.sf.gov), the City and County of San Francisco's open data, hosted by Tyler Technologies</li>
+            <li>New York City: NYC Open Data (data.cityofnewyork.us), hosted by Tyler Technologies</li>
+            <li>Chicago: the Chicago Data Portal (data.cityofchicago.org), hosted by Tyler Technologies, and from 2027 its data catalog (api.us.socrata.com)</li>
+            <li>Los Angeles: StreetsLA's sweeping routes on ArcGIS Online (services1.arcgis.com) and the City's street map (maps.lacity.org)</li>
+            <li>San José: the City's map server (geo.sanjoseca.gov)</li>
+            <li>Montreal: the Ville de Montréal (donnees.montreal.ca) and the Government of Québec's Adresses Québec road map (servicescarto.mern.gouv.qc.ca)</li>
+            <li>Jersey City: nothing, because its street cleaning schedule is built into the app</li>
+          </ul>
+        </td>
+        <td>Squares centered on the spot or the pin, so the service can tell where the spot is. Most are 20–300 m across; San José's are up to about 400 m, Montreal's up to about 660 m and New York's sign search about 900 m. For a San Francisco spot, also the IDs of the nearest parking meters and today's date; for a Chicago spot, also the ward sections found there. New York also downloads its citywide list of signs that have no map position, which carries no location. It's kept for up to a day and downloaded again during a New York lookup when it's more than 6 hours old, or when the last try failed.</td>
+        <td>To find that block's street cleaning and, in San Francisco, its parking rules, curbs, meters and flood zones. Sent when a spot is saved or adjusted (by you, by Detect Parking, or by a Shortcut or NFC tag), while you move the pin to place one, when you share a place to Sweepside, when Detect Parking asks whether you parked, and when Sweepside checks a saved spot again.</td>
       </tr>
       <tr>
-        <td>Other cities' open data, only for a spot in that city: NYC Open Data (data.cityofnewyork.us), the Chicago Data Portal (data.cityofchicago.org), the City of Los Angeles (StreetsLA on ArcGIS Online, and maps.lacity.org), the City of San José (geo.sanjoseca.gov), the Ville de Montréal (donnees.montreal.ca) and the Government of Québec's Adresses Québec road map (servicescarto.mern.gouv.qc.ca)</td>
-        <td>A small area around a parked spot or the pin (usually 100–300 m across; up to about 1.3 km for Montreal's street map), and street names</td>
-        <td>To find that block's street cleaning. Sent when you save or adjust a spot there, and when Sweepside checks a saved spot again.</td>
+        <td>Each city's public data services, for the "Can I park here?" map:
+          <ul>
+            <li>San Francisco: DataSF (data.sf.gov), including the Port of San Francisco's meters along the waterfront</li>
+            <li>New York City: NYC Open Data (data.cityofnewyork.us)</li>
+            <li>Chicago: the Chicago Data Portal (data.cityofchicago.org), the City of Chicago's map server (gisapps.chicago.gov) and from 2027 its data catalog (api.us.socrata.com)</li>
+            <li>Los Angeles: City of Los Angeles layers on ArcGIS Online (services1.arcgis.com, services5.arcgis.com) and the City's open data (data.lacity.org), hosted by Tyler Technologies</li>
+            <li>San José: the City's map server (geo.sanjoseca.gov)</li>
+            <li>Montreal: the Ville de Montréal (donnees.montreal.ca) and Adresses Québec (servicescarto.mern.gouv.qc.ca)</li>
+            <li>Jersey City: Jersey City's open data (data.jerseycitynj.gov, hosted by Opendatasoft, now Huwise) and the Jersey City Municipal Utilities Authority's traffic permit map (services6.arcgis.com, on ArcGIS Online)</li>
+          </ul>
+        </td>
+        <td>Squares around a fixed grid of 200 m cells (in Chicago, some are widened to take in the whole streets found in a cell), for the cells within about 400 m of the middle of the map, so together they show roughly where you're looking. Most squares are 200–300 m across; New York's are up to about 700 m, Chicago's widened ones often 500–750 m, and the Chicago and Los Angeles meter searches up to about 1 km. Some requests list what is in that area instead of a square: Port meter IDs with today's date (San Francisco), DOT sign order numbers (New York), ward sections (Chicago), street names (Los Angeles), and street names with house-number ranges (Chicago). Some requests also carry a date: today's for San Francisco's Port meters, yesterday's for Jersey City's temporary permits. Montreal's map also downloads a few citywide tables, with no location, the first time it shows Montreal each time the app runs (and again if that download fails).</td>
+        <td>To draw the curb rules on the map. Sent when you open the map, when you stop moving it while zoomed in, when you pick a city in it, and when you tap Retry. If you allow Location and you're in one of the app's cities, the map then moves to where you are and asks for the squares around you.</td>
       </tr>
       <tr>
-        <td>Jersey City's open data (data.jerseycitynj.gov, hosted by Opendatasoft) and the Jersey City Municipal Utilities Authority's traffic permit map (services6.arcgis.com, on ArcGIS Online)</td>
-        <td>A square about 280 m across for each part of the "Can I park here?" map you look at in Jersey City. The squares sit on a fixed grid, not around your spot or your location.</td>
-        <td>To show permit zones, snow emergency streets and temporary no-parking permits on that map. Jersey City's street cleaning schedule is built into the app, so saving or checking a spot there sends nothing.</td>
+        <td>Los Angeles's live parking sensors (data.lacity.org, LADOT's open data, hosted by Tyler Technologies)</td>
+        <td>A request for the whole city's sensor table. No location.</td>
+        <td>To show which metered spaces are free. Sent about every minute, or every few minutes when none of the meters loaded on the map have sensors, while the Los Angeles map is open, set to Now, and Sweepside is on screen.</td>
       </tr>
       <tr>
         <td>National Weather Service (api.weather.gov)</td>
@@ -158,7 +178,7 @@
     </tbody>
   </table>
   </div>
-  <p>These services handle what they receive under their own policies: <a href="https://www.sf.gov/information--privacy-policy-sfgov">City and County of San Francisco</a>, <a href="https://www.tylertech.com/privacy">Tyler Technologies</a>, each other city and agency named above, <a href="https://www.weather.gov/privacy">National Weather Service</a>, <a href="https://www.noaa.gov/protecting-your-privacy">NOAA</a>, <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps</a> and <a href="https://policies.google.com/privacy">Google</a>. We don't have access to their records.</p>
+  <p>These services handle what they receive under their own policies: <a href="https://www.sf.gov/information--privacy-policy-sfgov">City and County of San Francisco</a>, <a href="https://www.tylertech.com/privacy">Tyler Technologies</a>, <a href="https://www.esri.com/en-us/privacy/overview">Esri</a> (ArcGIS Online), <a href="https://www.huwise.com/en/privacy-policy/">Huwise</a> (formerly Opendatasoft), each other city and agency named above, <a href="https://www.weather.gov/privacy">National Weather Service</a>, <a href="https://www.noaa.gov/protecting-your-privacy">NOAA</a>, <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps</a> and <a href="https://policies.google.com/privacy">Google</a>. We don't have access to their records.</p>
 
   <h2>What we don't do</h2>
   <ul>
