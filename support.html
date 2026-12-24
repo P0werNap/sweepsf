@@ -95,7 +95,7 @@
   <details>
     <summary>Why do I get reminders for both sides of the street?</summary>
     <div>
-      <p>A phone's GPS is good to about 5–10 m, and most San Francisco streets are 12–20 m wide, so the location alone often can't tell which side you're on. Until you choose, Sweepside covers both sides so you never miss a sweep.</p>
+      <p>A phone's GPS is good to about 5–10 m, and most San Francisco streets are 12–20 m wide, so the location alone often can't tell which side you're on. Until you choose, Sweepside reminds you for both sides, to help you catch a sweep on either one.</p>
       <p>Answer the “Which side?” notification, or open the vehicle and tap your side. Once you've chosen the same side at a spot twice, Sweepside remembers it and uses it when you park there again. After the first time it still asks, and reminds you for both sides.</p>
     </div>
   </details>
@@ -110,8 +110,8 @@
   <details>
     <summary>When do reminders come?</summary>
     <div>
-      <p>For daytime cleaning: the evening before, a heads-up before it starts (1 hour by default) and a last call 5 minutes before tickets start. For overnight cleaning: a reminder at bedtime instead of a 2am alarm, unless you ask to be woken. Posted no-parking hours and time limits get the same kind of alerts. Sweepside also warns you before a car breaks the 72-hour rule; that's on by default too.</p>
-      <p>If you sleep through notifications, turn on <strong>Ring an Alarm</strong> in Settings › <strong>Reminders</strong> (iOS 26 or later). Sweepside then rings like an alarm clock 15, 30 or 60 minutes before street cleaning or no-parking hours, even on silent or in a Focus. Snooze gives you 10 more minutes, and Moved it cancels the alarm. Before 6am it rings only if Also Wake Me is on. It's off until you turn it on, and only on that iPhone.</p>
+      <p>For daytime cleaning: the evening before, a heads-up before it starts (1 hour by default) and a last call 5 minutes before the listed start. For overnight cleaning: a reminder at bedtime instead of a 2am alarm, unless you ask to be woken. In San Francisco, posted no-parking hours get the same kind of alerts. A posted time limit gets one alert, 20 minutes before it ends (sooner before the end for limits under 40 minutes). In San Francisco, Los Angeles and San Jose, Sweepside also has one reminder for the 72-hour rule, about 6 hours before, unless another reminder already tells you to move sooner. These are on by default too.</p>
+      <p>If you sleep through notifications, turn on <strong>Ring an Alarm</strong> in Settings › <strong>Reminders</strong> (iOS 26 or later). Sweepside then sets an iPhone alarm for 15, 30 or 60 minutes before street cleaning or no-parking hours. It's designed to ring on silent and in a Focus, but don't make it your only reminder: it can fail if the iPhone is off, permission is removed, or Sweepside hasn't been able to update. Open the app after you park and check the time. Snooze gives you 10 more minutes, and Moved it cancels the alarm. Before 6am it rings only if Also Wake Me is on. It's off until you turn it on, and only on that iPhone.</p>
       <p>Change them in Settings › <strong>Reminders</strong>; <strong>No-Parking Hours</strong>, <strong>Posted Time Limits</strong> and <strong>72-Hour Rule</strong> are under Alert Me About. Turning one off only stops its notifications: your car's card, the widget and the map still show it. <strong>Send a Test Notification</strong> there shows what one looks like; it's time-sensitive, so you can check that it gets through your Focus.</p>
     </div>
   </details>
@@ -125,10 +125,11 @@
   </details>
 
   <details>
-    <summary>Do reminders work on city holidays?</summary>
+    <summary>What happens on city holidays?</summary>
     <div>
-      <p>Yes. Sweepside follows SFMTA's holiday enforcement schedule: daytime street cleaning isn't enforced on city holidays, but overnight cleaning still is on most of them. Posted time limits are off on holidays; meters are enforced except on New Year's Day, Thanksgiving and Christmas.</p>
+      <p>In San Francisco, Sweepside follows SFMTA's holiday enforcement schedule, which lists daytime street cleaning as not enforced on city holidays and overnight cleaning as still enforced on most of them. It lists posted time limits as off on holidays, and meters as enforced except on New Year's Day, Thanksgiving and Christmas. Posted signs win.</p>
       <p>In Jersey City, reminders still come on holidays. The City usually suspends street cleaning on City holidays and announces other breaks on its own channels, so check before you skip a move.</p>
+      <p>In New York and Los Angeles, Sweepside skips the holidays on the city's published calendar once that year's dates are in the app. New York's are in through 2027. Los Angeles' are in for 2026 only, so in 2027 you're still reminded on holidays there until an app update adds them. In Chicago, San Jose and Montreal, reminders can still come on a holiday. Sweepside doesn't know about snow or emergency suspensions. Check the posted signs or the city's announcements before you skip a move.</p>
     </div>
   </details>
 
@@ -154,7 +155,7 @@
       <p>Detect Parking is part of Sweepside Pro. It notices when a drive ends and saves where the car stopped. While you're not driving it only watches for large moves, without GPS. When a drive starts, GPS runs until you park and walk away, then turns off. Only the parked spot is kept; the route is deleted.</p>
       <p>During a drive it also notices when your iPhone disconnects from your car's Bluetooth or CarPlay, and saves the spot without waiting for you to walk away, usually within a minute. It learns your car after your first detected park (Settings › <strong>Detect Parking</strong> › Car Connection shows it). This works only while Sweepside is running for that drive, so it isn't a replacement for the rest of parking detection, and headphones and speakers never count.</p>
       <p>It works only in the cities Sweepside covers: stops elsewhere are skipped. Bus and ride trips are skipped or asked about, and every detected spot's notification has <strong>Adjust</strong> and <strong>Undo</strong>.</p>
-      <p>It can miss very short moves (like across the street for street cleaning): tap <strong>Moved</strong> before you move. After you force-quit the app or in Low Power Mode, it may pause until you open the app again.</p>
+      <p>It can miss a park or save the wrong place, so check the saved spot. Very short moves (like across the street for street cleaning) are the easiest to miss: tap <strong>Moved</strong> before you move. After you force-quit the app or in Low Power Mode, it may pause until you open the app again.</p>
     </div>
   </details>
 
@@ -171,7 +172,7 @@
     <summary>How do flood alerts work?</summary>
     <div>
       <p>When the National Weather Service issues a flood or coastal flood warning, watch or advisory for San Francisco, and your vehicle is parked on the street where the City's flood maps show water can reach, Sweepside tells you when the water may come and when to move to higher ground. For coastal floods it uses NOAA's tide predictions.</p>
-      <p>The vehicle's screen shows whether a spot is in a flood zone even when there's no alert. Sweepside checks for alerts when it runs (opened, after you park, and in the background when iOS allows), so a sudden flash flood warning can come before it checks. The vehicle's screen and Settings › Reminders say when flood alerts were last checked; if it's been more than a few hours, open Sweepside while a storm or high tide is coming. The most serious ones also reach every phone as iOS Emergency Alerts. Turn flood alerts off in Settings › Reminders › <strong>Flood Alerts</strong>.</p>
+      <p>The vehicle's screen shows whether a spot is in a flood zone even when there's no alert. Sweepside checks for alerts when it runs (opened, after you park, and in the background when iOS allows), so a sudden flash flood warning can come before it checks. The vehicle's screen and Settings › Reminders say when flood alerts were last checked; if it's been more than a few hours, open Sweepside while a storm or high tide is coming. The most serious ones may also come as iOS Emergency Alerts, if those are turned on. Flood alerts are not an emergency service: follow official warnings, and never put yourself at risk to move a car. Turn flood alerts off in Settings › Reminders › <strong>Flood Alerts</strong>.</p>
     </div>
   </details>
 
@@ -194,19 +195,29 @@
     <summary>What can't Sweepside know?</summary>
     <div>
       <ul>
-        <li><strong>Temporary signs</strong> for moving vans, construction, film shoots or events aren't checked. Look for orange signs.</li>
+        <li><strong>Temporary signs</strong> for moving vans, construction, film shoots or events aren't checked. Look for temporary signs.</li>
+        <li><strong>Snow removal, snow emergencies and winter parking bans</strong>: you get no reminders for these in any city, Montreal and Chicago included. Watch for temporary signs and flashing lights, and check your city's notices.</li>
+        <li><strong>Rules with no sign</strong>, such as fire hydrants, driveways and crosswalks, may not be shown.</li>
         <li>City data can lag behind new signs, and some blocks have no street cleaning listed. Those show “No street cleaning listed”.</li>
         <li>GPS can be off by several meters, so check a spot near a corner, a driveway or a painted curb.</li>
-        <li>Notifications can be late if your iPhone is off or out of battery.</li>
+        <li>Notifications and alarms can be late or not come at all, for example if your iPhone is off, out of battery or in a Focus.</li>
       </ul>
-      <p><strong>Posted signs always win.</strong> Sweepside is a helper, and you're responsible for where you park.</p>
+      <p><strong>Posted signs always win.</strong> Sweepside is a helper, and you're responsible for where you park. Don't look at or handle it while you're driving.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How reliable is the Can I park here? map?</summary>
+    <div>
+      <p>It shows our reading of what the city's records list for the time you pick. It isn't permission to park. Records can be old or missing, many curbs have no data, and temporary signs usually aren't in them. Read the signs and the curb before you leave the car.</p>
+      <p>In Los Angeles, dots show what the city's parking sensors last reported. A sensor can be wrong, a space can fill before you get there, and an empty space may still be one where you can't park.</p>
     </div>
   </details>
 
   <details>
     <summary>Which cities does Sweepside work in?</summary>
     <div>
-      <p>San Francisco, New York City, Chicago, Los Angeles, San Jose, Montreal and Jersey City. In San Francisco it reads street cleaning, posted time limits, no-parking hours, painted curbs, meters and flood maps. In the other cities it reads street cleaning only, from each city's own published data, which can miss a block: always check the posted signs. A spot saved anywhere else gets no street cleaning reminders.</p>
+      <p>San Francisco, New York City, Chicago, Los Angeles, San Jose, Montreal and Jersey City. In San Francisco it reads street cleaning, posted time limits, no-parking hours, painted curbs, meters and flood maps. In the other cities, reminders cover street cleaning only, plus the 72-hour rule in Los Angeles and San Jose, from each city's own published data, which can miss a block: always check the posted signs. The Can I park here? map also shows other rules where a city publishes them, but you get no reminders for those. A spot saved anywhere else gets no street cleaning reminders.</p>
       <p>Jersey City's schedule comes from the City's 2019 table and a 2021 ordinance that moved many blocks from twice a week to once a week and changed some hours. The City hasn't said which blocks have changed, so Sweepside reminds you on every day and at every time either one lists. Your block's posted sign may show fewer days.</p>
     </div>
   </details>
@@ -228,13 +239,26 @@
   <details>
     <summary>Can someone else in my household see our car?</summary>
     <div>
-      <p>Yes, with Sweepside Pro. Open the vehicle and tap <strong>Share with Household</strong> at the top, next to Edit, then send the invitation with Messages, Mail or a link. The people you invite don't need Pro, and a car shared with them doesn't count as their one free vehicle. You all see its spot and permits, and each iPhone gets its own reminders. The people you invite can save a new spot or mark it moved. Both iPhones need to be signed in to iCloud.</p>
+      <p>Yes, with Sweepside Pro. Open the vehicle and tap <strong>Share with Household</strong> at the top, next to Edit, then send the invitation with Messages, Mail or a link. The people you invite don't need Pro, and a car shared with them doesn't count as their one free vehicle. You all see its name and license plate, its spot, up to 25 earlier parking spots with times, and its permits, and each iPhone gets its own reminders. The people you invite can change all of that too: save a new spot, mark it moved, or edit its permits. Both iPhones need to be signed in to iCloud.</p>
       <p>The same button shows who's in the share and lets you stop sharing. On a vehicle shared with you it reads <strong>Shared with You</strong>, where you can remove yourself. Deleting a shared vehicle on your iPhone only removes it from your iPhone; the owner keeps it.</p>
+      <p>For a car shared with you, parking detection asks before it saves a spot, unless this iPhone recognizes that car's CarPlay or Bluetooth or you tapped Moved it for that car. Then it saves the spot by itself, and everyone the car is shared with sees it.</p>
+      <p><strong>Worried someone is using Sweepside to see where you park?</strong> If the car was shared with you, open it, tap <strong>Shared with You</strong> and remove yourself. If you shared it, use the same button to stop sharing. Turn off Detect Parking too. The other person may notice that you left, so think about your safety first. Anyone signed in to your Apple Account on their iPhone can also see your vehicles.</p>
     </div>
   </details>
 
+  <h2 id="credits">Data credits and notices</h2>
+  <p>We select, combine and interpret this data to show rules and reminders. No city or agency checks or endorses the result.</p>
+  <ul>
+    <li><strong>Chicago:</strong> This site provides applications using data that has been modified for use from its original source, www.cityofchicago.org, the official website of the City of Chicago. The City of Chicago makes no claims as to the content, accuracy, timeliness, or completeness of any of the data provided at this site. The data provided at this site is subject to change at any time. It is understood that the data provided at this site is being used at one's own risk.</li>
+    <li><strong>Montreal:</strong> contains data from Signalisation (stationnement sur rue) and Signalisation routière (Ville de Montréal, taken from the City's <a href="https://donnees.montreal.ca/">open data site</a>), on-street paid parking data (Agence de mobilité durable de Montréal) and Adresses Québec (Ministère des Ressources naturelles et des Forêts, Gouvernement du Québec), read when you use the app and used under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a> license. We changed and interpreted the data.</li>
+    <li><strong>Jersey City:</strong> contains information from Parking Zones (City of Jersey City), which is made available under the <a href="https://opendatacommons.org/licenses/by/1-0/">ODC Attribution License</a>. Street cleaning comes from the City's 2019 schedule and Ordinance 21-079. Road lines and city limits: NJ Office of Information Technology, Office of GIS (NJOGIS).</li>
+    <li><strong>New York City:</strong> NYC Open Data, Department of Transportation parking signs and related street data, read when you use the app.</li>
+    <li><strong>San Francisco:</strong> DataSF. <strong>San Jose:</strong> contains street sweeping, street, curb, permit zone and parking meter data from the City of San José (<a href="https://data.sanjoseca.gov/">San José Open Data</a>), used under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution</a> license. We changed and interpreted the data. <strong>Los Angeles:</strong> public data from the City of Los Angeles (LADOT, StreetsLA).</li>
+    <li><strong>Flood alerts and tides:</strong> National Weather Service and NOAA.</li>
+  </ul>
+
   <footer>
-    <p>Sweepside is not affiliated with the City and County of San Francisco, SFMTA, or any other city or agency whose data it reads. <a href="privacy.html">Privacy Policy</a></p>
+    <p>Published by Rumy Friend LLC. Sweepside is not affiliated with the City and County of San Francisco, SFMTA, or any other city or agency whose data it reads. <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="terms-fr.html" lang="fr-CA" hreflang="fr-CA">Conditions (Québec)</a></p>
   </footer>
 </main>
 </body>
